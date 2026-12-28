@@ -1,0 +1,49 @@
+export type SiteConfig = typeof siteConfig;
+
+export const siteConfig = {
+  name: "Neighbourly",
+  description: "Connect with your community. Share skills, tools, and services locally.",
+  navItems: [
+    {
+      label: "Services",
+      href: "/services",
+    },
+  ],
+  navMenuItems: [
+    {
+      label: "Dashboard",
+      href: "/dashboard",
+    },
+    {
+      label: "My Account",
+      href: "/account",
+    },
+    {
+      label: "My Services",
+      href: "/my-services",
+    },
+    {
+      label: "My Bookings",
+      href: "/bookings",
+    },
+    {
+      label: "Settings",
+      href: "/settings",
+    },
+    {
+      label: "Help & Support",
+      href: "/help",
+    },
+    {
+      label: "Logout",
+      href: "/logout",
+    },
+  ],
+  links: {
+    github: "https://github.com/neighbourly-app",
+    twitter: "https://twitter.com/neighbourly_app",
+    docs: "/docs",
+    discord: "https://discord.gg/neighbourly",
+    sponsor: "https://patreon.com/neighbourly",
+  },
+};
